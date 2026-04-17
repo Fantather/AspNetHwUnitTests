@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="AspNetHwUnitTests.Tests/AspNetHwUnitTests.Tests.csproj" Id="589b35d8-912e-482a-bb0d-e0b79c56218e" />
+  <Project Path="AspNetHwUnitTests/AspNetHwUnitTests.csproj" />
+</Solution>
